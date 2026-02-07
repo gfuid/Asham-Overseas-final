@@ -7,7 +7,6 @@ import About from './components/About.tsx';
 import Reviews from './components/Reviews.tsx';
 import Inquiry from './components/Inquiry.tsx';
 import Footer from './components/Footer.tsx';
-import AIConsultant from './components/AIConsultant.tsx';
 
 const App: React.FC = () => {
   return (
@@ -15,7 +14,7 @@ const App: React.FC = () => {
       <Header />
       <main>
         <Hero />
-        
+
         {/* Quality Bar */}
         <div className="bg-indigo-900 py-6">
           <div className="container mx-auto px-4 overflow-hidden">
@@ -32,9 +31,9 @@ const App: React.FC = () => {
         <Inquiry />
       </main>
       <Footer />
-      <AIConsultant />
 
-      <style dangerouslySetInnerHTML={{ __html: `
+      <style dangerouslySetInnerHTML={{
+        __html: `
         @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
         @keyframes slideUp { from { opacity: 0; transform: translateY(30px); } to { opacity: 1; transform: translateY(0); } }
         @keyframes marquee { 0% { transform: translateX(0); } 100% { transform: translateX(-50%); } }

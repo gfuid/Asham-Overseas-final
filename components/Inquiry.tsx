@@ -31,7 +31,7 @@ const Inquiry: React.FC = () => {
               <span className="text-indigo-400 font-bold tracking-widest uppercase text-xs">Partner with us</span>
               <h2 className="text-3xl md:text-5xl font-bold mt-4 mb-6 md:mb-8 leading-tight">Let's Discuss Your Wholesale Requirements</h2>
               <p className="text-slate-400 text-base md:text-lg mb-8 md:mb-12">
-                Whether it's for a hotel chain, hospital, or retail business, we provide the best deals on bulk orders. 
+                Whether it's for a hotel chain, hospital, or retail business, we provide the best deals on bulk orders.
                 Experience Panipat's quality at competitive factory pricing.
               </p>
 
@@ -62,7 +62,7 @@ const Inquiry: React.FC = () => {
                   </div>
                   <div>
                     <div className="text-[10px] md:text-sm text-slate-400 font-medium uppercase tracking-wider">Visit Factory</div>
-                    <div className="text-sm md:text-lg font-medium leading-snug">396 A-Block, Ansal Sushant City,<br/>Panipat - 132103, Haryana</div>
+                    <div className="text-sm md:text-lg font-medium leading-snug">396 A-Block, Ansal Sushant City,<br />Panipat - 132103, Haryana</div>
                   </div>
                 </div>
               </div>
@@ -73,12 +73,12 @@ const Inquiry: React.FC = () => {
               <form onSubmit={handleSubmit} className="space-y-4 md:space-y-6">
                 <div>
                   <label className="block text-[10px] md:text-xs font-bold text-slate-400 uppercase tracking-wider mb-2">Full Name</label>
-                  <input 
+                  <input
                     required
-                    type="text" 
+                    type="text"
                     placeholder="Enter your name"
                     value={formData.name}
-                    onChange={e => setFormData({...formData, name: e.target.value})}
+                    onChange={e => setFormData({ ...formData, name: e.target.value })}
                     className="w-full bg-slate-50 border border-slate-100 rounded-xl px-4 py-3 md:px-5 md:py-4 focus:ring-2 focus:ring-indigo-600 outline-none transition-all text-sm"
                   />
                 </div>
@@ -86,28 +86,28 @@ const Inquiry: React.FC = () => {
                   <label className="block text-[10px] md:text-xs font-bold text-slate-400 uppercase tracking-wider mb-2">Phone Number</label>
                   <div className="flex gap-2">
                     <div className="bg-slate-50 border border-slate-100 rounded-xl px-3 py-3 md:px-4 md:py-4 text-slate-400 font-medium text-sm">+91</div>
-                    <input 
+                    <input
                       required
-                      type="tel" 
+                      type="tel"
                       placeholder="9999999999"
                       value={formData.phone}
-                      onChange={e => setFormData({...formData, phone: e.target.value})}
+                      onChange={e => setFormData({ ...formData, phone: e.target.value })}
                       className="flex-1 bg-slate-50 border border-slate-100 rounded-xl px-4 py-3 md:px-5 md:py-4 focus:ring-2 focus:ring-indigo-600 outline-none transition-all text-sm"
                     />
                   </div>
                 </div>
                 <div>
                   <label className="block text-[10px] md:text-xs font-bold text-slate-400 uppercase tracking-wider mb-2">Requirement Details</label>
-                  <textarea 
+                  <textarea
                     required
                     rows={4}
                     placeholder="Tell us what you are looking for..."
                     value={formData.details}
-                    onChange={e => setFormData({...formData, details: e.target.value})}
+                    onChange={e => setFormData({ ...formData, details: e.target.value })}
                     className="w-full bg-slate-50 border border-slate-100 rounded-xl px-4 py-3 md:px-5 md:py-4 focus:ring-2 focus:ring-indigo-600 outline-none transition-all resize-none text-sm"
                   ></textarea>
                 </div>
-                <button 
+                <button
                   type="submit"
                   className="w-full bg-indigo-600 text-white font-bold py-4 md:py-5 rounded-xl md:rounded-2xl hover:bg-indigo-700 shadow-lg shadow-indigo-200 transition-all flex items-center justify-center gap-3 text-sm md:text-base"
                 >
